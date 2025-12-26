@@ -1,0 +1,21 @@
+{
+  "name": "Drum Kit",
+  "short_name": "DrumKit",
+  "description": "Interactive Drum Kit with Multi-touch and PWA support",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#283149",
+  "theme_color": "#DA0463",
+  "icons": [
+    {
+      "src": "images/favicon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "images/favicon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

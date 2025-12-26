@@ -1,0 +1,113 @@
+/* ---------------- Global ---------------- */
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1f2937, #283149);
+  text-align: center;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* ---------------- Title ---------------- */
+h1 {
+  margin-top: 20px;
+  font-size: clamp(2.5rem, 5vw, 5rem);
+  color: #DBEDF3;
+  font-family: "Arvo", cursive;
+  text-shadow: 3px 0px #DA0463;
+}
+
+.subtitle {
+  color: #b8c6db;
+  font-size: 1rem;
+  margin-top: -10px;
+}
+
+/* ---------------- Drum Set Layout ---------------- */
+.set {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap; 
+  gap: 15px;
+  max-width: 100%; 
+  margin: 60px auto;
+  padding: 0 20px;
+}
+
+/* ---------------- Drum Buttons ---------------- */
+.drum {
+  outline: none;
+  border: 6px solid #404B69;
+  width: 140px;
+  height: 140px;
+
+  font-size: 3.5rem;
+  font-family: "Arvo", cursive;
+  font-weight: 900;
+  color: #DA0463;
+  text-shadow: 2px 0 #DBEDF3;
+
+  border-radius: 18px;
+  background-color: #ffffff;
+  background-size: cover;
+  background-position: center;
+
+  display: flex;
+  flex-shrink: 0; 
+  align-items: center;
+  justify-content: center;
+
+  cursor: pointer;
+  transition: transform 0.1s ease, box-shadow 0.1s ease, opacity 0.1s ease;
+}
+
+/* ---------------- Drum Images ---------------- */
+.w { background-image: url("images/tom1.png"); }
+.a { background-image: url("images/tom2.png"); }
+.s { background-image: url("images/tom3.png"); }
+.d { background-image: url("images/tom4.png"); }
+.j { background-image: url("images/snare.png"); }
+.k { background-image: url("images/crash.png"); }
+.l { background-image: url("images/kick.png"); }
+
+/* ---------------- Press Effect ---------------- */
+.pressed {
+  transform: scale(0.95);
+  opacity: 0.7;
+  box-shadow: 0 6px 15px rgba(219, 237, 243, 0.5);
+}
+
+/* ---------------- Footer ---------------- */
+footer {
+  padding: 15px 0;
+  font-family: sans-serif;
+  color: #DBEDF3;
+  font-size: 0.9rem;
+  opacity: 0.85;
+}
+
+/* ---------------- Desktop Hover ---------------- */
+@media (hover: hover) {
+  .drum:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 20px rgba(0, 0, 0, 0.4);
+  }
+}
+
+/* ---------------- Small Screens ---------------- */
+@media (max-width: 600px) {
+  .drum {
+    width: 110px;
+    height: 110px;
+    font-size: 2.8rem;
+  }
+}
